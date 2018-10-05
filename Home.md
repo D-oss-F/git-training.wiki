@@ -84,4 +84,6 @@ uftrace는 코드를 개발한다기보다 분석을 하는데 잘 쓰여지는 
 
 ### 3)uftrace osseu17 실습 설명 (몇개case)
 1. nmap
+2. chrome
+3. 
 
